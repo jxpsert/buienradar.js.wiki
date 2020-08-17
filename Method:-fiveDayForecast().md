@@ -18,3 +18,8 @@ buienradar.fiveDayForecast().then(forecast=> console.log(forecast));
   maxRain: 3,
   summary: 'Afwisselend bewolkt met (mogelijk) wat lichte regen'
 }``
+
+###Notes
+chanceOfRain: chance of rain, 0 - 100%
+minRain: minimal rain in millimetres
+maxRain: maximum rain in millimetres

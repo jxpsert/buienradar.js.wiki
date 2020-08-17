@@ -26,6 +26,8 @@ buienradar.getStation(6391).then(stationInfo => console.log(stationInfo));
   time: '2020-08-17T15:50:00'
 }``
 ### Notes
+windspeed: wind speed in km/h
+
 location: [latitude, longitude]
 
 rainfall: amount of rain in millimetres

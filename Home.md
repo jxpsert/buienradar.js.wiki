@@ -2,6 +2,11 @@
 
 This is just some basic documentation.
 
+### Examples
+[Get all station names](https://github.com/jxpsert/buienradar.js/wiki/Example:-Get-all-station-names.)
+
+### Methods
+
 [.fiveDayForecast()](https://github.com/jxpsert/buienradar.js/wiki/Method:-fiveDayForecast())
 
 [.getForecast()](https://github.com/jxpsert/buienradar.js/wiki/Method:-getForecast())
@@ -11,5 +16,7 @@ This is just some basic documentation.
 [.getStationId](https://github.com/jxpsert/buienradar.js/wiki/Method:-getStationId())
 
 [.stations()](https://github.com/jxpsert/buienradar.js/wiki/Method:-stations())
+
+### Properties
 
 There's also ``.version``, ``.copyright``, and ``.terms``.

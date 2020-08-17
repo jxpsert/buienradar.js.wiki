@@ -1,6 +1,7 @@
 ## **buienradar.getStationId()**
 
 _Get a station ID from a location name_
+
 Returns: number
 
 Example:

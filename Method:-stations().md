@@ -1,6 +1,7 @@
 ## **buienradar.stations()**
 
 _Get all stations_
+
 Returns: array
 
 Example:

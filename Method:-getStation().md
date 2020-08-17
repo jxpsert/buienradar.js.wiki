@@ -25,3 +25,9 @@ buienradar.getStation(6391).then(stationInfo => console.log(stationInfo));
   rainfallLast: [ 0, 1.2 ],
   time: '2020-08-17T15:50:00'
 }``
+### Notes
+location: [latitude, longitude]
+
+rainfall: amount of rain in millimetres
+
+rainfallLast: [last hour, last 24 hours] in millimetres

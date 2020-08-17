@@ -13,7 +13,7 @@ This is just some basic documentation.
 
 [.getStation()](https://github.com/jxpsert/buienradar.js/wiki/Method:-getStation())
 
-[.getStationId](https://github.com/jxpsert/buienradar.js/wiki/Method:-getStationId())
+[.getStationId()](https://github.com/jxpsert/buienradar.js/wiki/Method:-getStationId())
 
 [.stations()](https://github.com/jxpsert/buienradar.js/wiki/Method:-stations())
 

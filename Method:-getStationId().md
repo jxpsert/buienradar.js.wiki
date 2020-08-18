@@ -7,7 +7,7 @@ Returns: number
 Example:
 
 ```JS
-const buienradar = require('./buienradar.js');
+const buienradar = require('buienradar.js');
 buienradar.getStationId("Arnhem").then(stationid => console.log(stationid));
 ```
 ``Output: 6391``

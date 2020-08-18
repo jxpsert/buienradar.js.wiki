@@ -7,7 +7,7 @@ Returns: JSON
 Example:
 
 ```JS
-const buienradar = require('./buienradar.js');
+const buienradar = require('buienradar.js');
 buienradar.getStation(6391).then(stationInfo => console.log(stationInfo));
 ```
 ``Output: {

@@ -7,7 +7,7 @@ Returns: array
 Example:
 
 ```JS
-const buienradar = require('./buienradar.js');
+const buienradar = require('buienradar.js');
 buienradar.stations().then(array=> console.log(array));
 ```
 ``Output: [
